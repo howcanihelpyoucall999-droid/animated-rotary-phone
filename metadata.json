@@ -1,0 +1,6 @@
+{
+  "name": "Passport AI Photo Maker",
+  "description": "A client-side passport-size photo maker with in-browser AI background removal, face auto-alignment, and multiple sizing options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
